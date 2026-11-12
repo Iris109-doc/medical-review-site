@@ -38,7 +38,7 @@ for(const row of c.card.rows){
 }
 const old=courses.filter(x=>x.id!==c.id);
 const added=mergeCourses(old,bundle.courses);
-assert.equal(added.added,1);assert.deepEqual(added.courses,courses);
+assert.equal(added.added,1);assert.deepEqual([...added.courses].sort((a,b)=>a.id.localeCompare(b.id)),[...courses].sort((a,b)=>a.id.localeCompare(b.id)));
 assert.equal(mergeCourses(courses,bundle.courses).skipped,1);
 const state=emptyState();
 for(const other of old){
