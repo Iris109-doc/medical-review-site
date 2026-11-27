@@ -24,7 +24,7 @@ const canonical=s=>s.normalize('NFKC').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCas
 const prompts=courses.flatMap(c=>c.questions.map(q=>canonical(q.prompt)));
 assert.equal(new Set(prompts).size,prompts.length,'Cross-course normalized duplicate');
 const old=courses.filter(x=>x.id!==c.id), added=mergeCourses(old,bundle.courses);
-assert.equal(added.added,1);assert.deepEqual(added.courses,courses);
+assert.equal(added.added,1);assert.deepEqual(added.courses,[...old,c]);
 assert.equal(mergeCourses(courses,bundle.courses).skipped,1);
 const before=emptyState();
 for(const other of old){const q=other.questions.find(q=>q.type==='mcq');before.attempts.push({id:`synthetic-${other.id}`,courseId:other.id,revision:other.revision,questionId:q.id,selected:q.answer,correct:true,at:1});before.read[`${other.id}/${other.nodes[0].id}`]=true;before.mastery[`${other.id}/${other.nodes[0].id}`]='learning'}

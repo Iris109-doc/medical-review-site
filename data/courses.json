@@ -24721,6 +24721,3591 @@
           }
         ]
       }
+    },
+    {
+      "id": "ent-nasal-anatomy-physiology",
+      "revision": 1,
+      "title": "鼻解剖和生理",
+      "subtitle": "从鼻腔定位和鼻窦引流到鼻周期与空气调节",
+      "discipline": "耳鼻咽喉科学",
+      "chapters": [
+        "外鼻与鼻腔",
+        "黏膜、血管与神经",
+        "鼻窦解剖与引流",
+        "鼻与鼻窦生理"
+      ],
+      "reviewMinutes": 50,
+      "cardMinutes": "5–10",
+      "confirmed": true,
+      "confirmationNote": "经确认收录的通用课程知识、精简卡片及练习。",
+      "sourceNote": "依据《鼻解剖和生理.pdf》8 页笔记，按 PDF 页码从 1 起定位。题目为根据课程知识编写的复习练习。",
+      "sources": [
+        {
+          "id": "notes",
+          "title": "鼻解剖和生理.pdf（笔记）",
+          "pages": 8
+        }
+      ],
+      "nodes": [
+        {
+          "id": "nasal-external",
+          "title": "外鼻的形态、支架与回流",
+          "chapter": "外鼻与鼻腔",
+          "summary": "区分外鼻上部骨性支架、中下部软骨支架及静脉交通。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "外形",
+              "外鼻位于面部中央，近似倒置三棱锥，表面可辨鼻根、鼻背、鼻尖、鼻翼和鼻小柱等。"
+            ],
+            [
+              "皮肤",
+              "外鼻上中段皮肤较薄，鼻尖、鼻翼皮脂腺较丰富。"
+            ],
+            [
+              "支架",
+              "上部为鼻骨、额骨鼻部和上颌骨额突；中段以鼻外侧软骨支撑，下部包括大翼软骨。"
+            ],
+            [
+              "神经与回流",
+              "眶下神经参与外鼻感觉，面神经颊支参与运动。内眦静脉与眼静脉相交通，可联系海绵窦。"
+            ]
+          ],
+          "framework": [
+            "由上而下定位支架",
+            "区分一般感觉与面肌运动",
+            "沿眼静脉追踪潜在回流通道"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-vestibule",
+          "title": "鼻前庭与固有鼻腔",
+          "chapter": "外鼻与鼻腔",
+          "summary": "沿前后轴定位鼻阀、固有鼻腔与鼻咽。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "前后顺序",
+              "前鼻孔 → 鼻前庭 → 鼻内孔（鼻阈、鼻阀）→ 固有鼻腔 → 后鼻孔 → 鼻咽。"
+            ],
+            [
+              "鼻前庭",
+              "以皮肤为衬里，有鼻毛毛囊、皮脂腺、汗腺，鼻疖可起自毛囊。"
+            ],
+            [
+              "固有鼻腔",
+              "前起鼻内孔，后止后鼻孔，冠状切面顶窄下宽。"
+            ]
+          ],
+          "framework": [
+            "以鼻阀区分前庭和固有鼻腔",
+            "用皮肤与鼻毛确认前庭",
+            "用后鼻孔确立鼻咽入口"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1,
+                2
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-septum",
+          "title": "鼻中隔的组成",
+          "chapter": "外鼻与鼻腔",
+          "summary": "鼻中隔是固有鼻腔的内侧壁，由骨和软骨共同构成。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "软骨",
+              "鼻中隔软骨也称方形软骨。"
+            ],
+            [
+              "主要骨板",
+              "筛骨垂直板与犁骨参与骨性鼻中隔。"
+            ],
+            [
+              "下方骨嵴",
+              "上颌骨鼻嵴和腭骨鼻嵴参与下方支撑。"
+            ]
+          ],
+          "framework": [
+            "先记方形软骨和两块骨板",
+            "再补两个下方骨嵴"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-walls",
+          "title": "固有鼻腔的四壁",
+          "chapter": "外鼻与鼻腔",
+          "summary": "用鼻中隔、鼻甲、硬腭和筛板确定定位。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "内外侧",
+              "内壁为鼻中隔，外侧壁有鼻甲及鼻道。"
+            ],
+            [
+              "底壁",
+              "硬腭。笔记分为前约 3/4 的上颌骨腭突和后约 1/4 的腭骨水平部。"
+            ],
+            [
+              "顶壁",
+              "由前向后涉及鼻骨及额骨鼻突、筛板与蝶窦前壁。筛孔供嗅丝通过。"
+            ]
+          ],
+          "framework": [
+            "先分内、外侧，再找顶与底",
+            "将筛板筛孔与嗅觉通路联记"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                4,
+                6
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-meatus",
+          "title": "鼻甲、鼻道与总鼻道",
+          "chapter": "外鼻与鼻腔",
+          "summary": "识别鼻甲内外两侧的腔隙。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "鼻甲归属",
+              "上、中鼻甲属筛骨，下鼻甲为独立骨。三者中上鼻甲最小。"
+            ],
+            [
+              "上、中、下鼻道",
+              "分别位于对应鼻甲的外下方。"
+            ],
+            [
+              "总鼻道",
+              "位于各鼻甲与鼻中隔之间。"
+            ]
+          ],
+          "framework": [
+            "找到鼻甲和鼻中隔",
+            "根据内侧还是外下方命名所在腔隙"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-ostiomeatal",
+          "title": "中鼻甲基板与窦口鼻道复合体",
+          "chapter": "外鼻与鼻腔",
+          "summary": "认识前后筛房的分界及多窦共同引流区域。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "中鼻甲基板",
+              "中鼻甲后部向外转折附着于眶纸板，分隔前、后组筛房。"
+            ],
+            [
+              "中鼻道结构",
+              "钩突、筛泡、半月裂、筛漏斗与额隐窝位于中鼻道相关区域。"
+            ],
+            [
+              "复合体",
+              "笔记以筛漏斗为中心描述周围解剖区域；此处异常可影响前组鼻窦通气与引流。"
+            ]
+          ],
+          "framework": [
+            "把筛房分界与排出口分开定位",
+            "将多个前组鼻窦的引流汇总到中鼻道区域"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                5,
+                6
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-drainage",
+          "title": "鼻窦及鼻泪管开口",
+          "chapter": "鼻窦解剖与引流",
+          "summary": "按开口位置回顾前组、后组和泪液引流。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "前组",
+              "额窦、上颌窦、前组筛窦均引流至中鼻道。"
+            ],
+            [
+              "后组",
+              "后组筛窦开口于上鼻道，蝶窦开口于上鼻甲内后上方的蝶筛隐窝。"
+            ],
+            [
+              "下鼻道",
+              "鼻泪管开口于下鼻道。"
+            ],
+            [
+              "腔道联系",
+              "鼻窦经窦口与鼻腔相通，黏膜相连续。"
+            ]
+          ],
+          "framework": [
+            "前组统一记中鼻道",
+            "后组分别记上鼻道和蝶筛隐窝",
+            "下鼻道记鼻泪管"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                5,
+                6
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-olfactory",
+          "title": "嗅区与嗅觉传导",
+          "chapter": "黏膜、血管与神经",
+          "summary": "从嗅裂所在位置追踪到嗅球和嗅皮层。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "分布",
+              "按笔记，嗅裂区涉及上、中鼻甲内侧及相对的鼻中隔黏膜。"
+            ],
+            [
+              "细胞与传导",
+              "双极嗅细胞的轴突成嗅丝，经筛板上的筛孔至嗅球，再经嗅束向嗅皮层传递。"
+            ],
+            [
+              "用途",
+              "嗅觉有助于辨识气味、发现危险和参与食欲调节。"
+            ]
+          ],
+          "framework": [
+            "先定位嗅裂",
+            "再追踪嗅丝、筛孔、嗅球和嗅束"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                3,
+                4,
+                7
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-respiratory",
+          "title": "呼吸区黏膜与黏液纤毛运输",
+          "chapter": "黏膜、血管与神经",
+          "summary": "分清鼻窦腔内和鼻腔内两个运输方向。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "呼吸区后部",
+              "以假复层纤毛柱状上皮为典型，连续于鼻咽部与鼻窦黏膜。"
+            ],
+            [
+              "黏液来源",
+              "黏膜下腺参与分泌并形成黏液毯。下鼻甲黏膜可见黏液腺、杯状细胞。"
+            ],
+            [
+              "运输方向",
+              "鼻窦纤毛朝本窦开口运输；鼻腔呼吸区纤毛向后朝鼻咽运送黏液。"
+            ]
+          ],
+          "framework": [
+            "依次判断分泌、捕获、转运",
+            "先找自然窦口，再追踪至鼻咽"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                3,
+                7
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-arterial",
+          "title": "鼻腔动脉与黎氏区",
+          "chapter": "黏膜、血管与神经",
+          "summary": "理解双重动脉来源和常见前部出血位置。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "颈外动脉系统",
+              "颈外动脉 → 上颌动脉 → 蝶腭动脉。"
+            ],
+            [
+              "颈内动脉系统",
+              "颈内动脉 → 眼动脉 → 筛前、筛后动脉。"
+            ],
+            [
+              "黎氏区",
+              "位于鼻中隔前下部，其表浅动脉吻合有助于解释该处容易出血。"
+            ]
+          ],
+          "framework": [
+            "分别追踪颈内、颈外系统",
+            "用鼻中隔前下部定位黎氏区"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-venous-neural",
+          "title": "鼻腔静脉与感觉、自主神经",
+          "chapter": "黏膜、血管与神经",
+          "summary": "区分静脉回流、一般感觉与自主神经。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "静脉",
+              "鼻腔上部可经眼上、眼下静脉联系海绵窦。吴氏静脉丛经典定位为下鼻道外侧壁后部。"
+            ],
+            [
+              "一般感觉",
+              "三叉神经眼支 V1 如筛前、筛后神经，上颌支 V2 如眶下神经；笔记另列蝶腭神经。"
+            ],
+            [
+              "自主神经",
+              "交感与副交感成分在翼管内组成翼管神经，通向翼腭神经节区域。"
+            ]
+          ],
+          "framework": [
+            "分别确定血管、感觉神经或自主神经",
+            "定位吴氏静脉丛，结合实际出血位置判断病源"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-frontal",
+          "title": "额窦的壁与毗邻",
+          "chapter": "鼻窦解剖与引流",
+          "summary": "认识发育变异和额窦后壁的颅内毗邻。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "位置与发育",
+              "位于额骨内外板之间，发育可不对称，甚至一侧或双侧缺如。"
+            ],
+            [
+              "后壁",
+              "邻近颅前窝额叶硬脑膜，感染可沿相邻结构蔓延。"
+            ],
+            [
+              "底壁",
+              "外侧为眶顶，内侧邻前筛顶；开口位于窦底内侧，引流至中鼻道。"
+            ]
+          ],
+          "framework": [
+            "从额骨定位窦腔",
+            "区分底壁眶顶与后壁颅前窝"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-maxillary-a",
+          "title": "上颌窦顶、底与前壁",
+          "chapter": "鼻窦解剖与引流",
+          "summary": "用牙、上颌窦和眼眶建立上下方位。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "位置",
+              "上颌骨体内，通常为最大的鼻窦。"
+            ],
+            [
+              "顶壁",
+              "为眶下壁；眶下管中有眶下血管和眶下神经。"
+            ],
+            [
+              "底壁",
+              "为牙槽突区域，近同侧上颌 5、6、7 牙。牙源感染可先累及上颌窦，再可能向眼眶蔓延。"
+            ],
+            [
+              "前壁",
+              "中央较薄的凹陷称尖牙窝。"
+            ]
+          ],
+          "framework": [
+            "先判断变化来自窦顶还是窦底",
+            "牙、窦、眶三个空间依次追踪"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-maxillary-b",
+          "title": "上颌窦内侧壁、窦口与后外壁",
+          "chapter": "鼻窦解剖与引流",
+          "summary": "区分内侧骨壁的毗邻与自然开口的位置。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "自然窦口",
+              "位于内侧壁前上方区域，引流至中鼻道。"
+            ],
+            [
+              "内侧壁与下鼻道",
+              "上颌窦内侧壁构成下鼻道外壁的大部分；相关裂孔区部分由黏膜与结缔组织封闭，称鼻囟门。"
+            ],
+            [
+              "后外壁",
+              "毗邻翼腭窝和颞下窝。"
+            ],
+            [
+              "发育",
+              "出生时已经存在，随后随颌面生长而继续发育。"
+            ]
+          ],
+          "framework": [
+            "先定内侧壁与后外壁",
+            "分辨自然窦口与骨壁相邻鼻道"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-ethmoid",
+          "title": "筛窦气房与眶、颅底毗邻",
+          "chapter": "鼻窦解剖与引流",
+          "summary": "识别筛顶、眶纸板和可变的气房范围。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "构造",
+              "位于鼻腔外上方和眼眶内侧，由多个含气小房组成，大小及分布可不对称。"
+            ],
+            [
+              "前后组",
+              "由中鼻甲基板分隔；前组至中鼻道，后组至上鼻道。"
+            ],
+            [
+              "四向定位",
+              "内侧邻鼻腔，外侧邻眼眶和眶纸板，上方为筛顶，后方邻蝶窦前壁。"
+            ]
+          ],
+          "framework": [
+            "用基板定前后",
+            "用眶纸板定外侧",
+            "用筛顶定上方"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                6
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-sphenoid",
+          "title": "蝶窦与颅底的毗邻",
+          "chapter": "鼻窦解剖与引流",
+          "summary": "识别蝶窦顶、后及外侧的重要邻接结构。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "位置和开口",
+              "蝶骨体内的含气腔，经前壁开口于蝶筛隐窝。"
+            ],
+            [
+              "后壁和顶壁",
+              "后壁对应斜坡。顶壁形成蝶鞍底，上承垂体。"
+            ],
+            [
+              "外侧",
+              "邻海绵窦、颈内动脉和视神经等。气化较充分时，视神经管和颈内动脉可形成窦腔邻近隆起。"
+            ]
+          ],
+          "framework": [
+            "前壁找窦口",
+            "顶壁找蝶鞍和垂体",
+            "向外识别海绵窦和重要神经血管"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-airflow",
+          "title": "鼻阻力与生理性鼻周期",
+          "chapter": "鼻与鼻窦生理",
+          "summary": "把气道固定狭窄和双侧鼻甲血管交替变化联系到经鼻通气。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "鼻阻力",
+              "鼻瓣区位于鼻腔前部，较狭窄，对经鼻气流阻力贡献大。"
+            ],
+            [
+              "鼻周期",
+              "下鼻甲黏膜容量血管交替收缩、充盈，左右阻力此消彼长，双侧总阻力相对稳定。"
+            ],
+            [
+              "时间",
+              "笔记给出的周期约 2–7 小时，有个体差异。"
+            ]
+          ],
+          "framework": [
+            "先定位鼻瓣区",
+            "再比较左右下鼻甲和双侧总鼻阻力"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-conditioning",
+          "title": "空气调节与防御",
+          "chapter": "鼻与鼻窦生理",
+          "summary": "区分温湿度调节、颗粒过滤和分泌物防御。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "加温与加湿",
+              "海绵状血窦有助换热。黏膜腺体含水分泌物有助增加空气湿度。"
+            ],
+            [
+              "物理清洁",
+              "鼻毛拦截颗粒，黏液纤毛系统捕集并转运，喷嚏可清除刺激物。"
+            ],
+            [
+              "分泌物防御",
+              "溶菌酶和乳铁蛋白参与非特异性防御；笔记也列出 IgA 等免疫球蛋白。"
+            ]
+          ],
+          "framework": [
+            "对照加温与加湿所依赖的结构",
+            "按拦截、捕集、运输和排出理解物理防御"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                7
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-resonance",
+          "title": "共鸣、反射与黏膜吸收",
+          "chapter": "鼻与鼻窦生理",
+          "summary": "联系鼻音和鼻腔通畅度，回顾反射与吸收。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "共鸣",
+              "鼻腔与鼻窦参与声音共鸣。鼻腔阻塞可能呈闭塞性鼻音，腭咽闭合不良可能呈开放性鼻音。"
+            ],
+            [
+              "反射",
+              "鼻黏膜受到刺激后，三叉神经一般感觉传入可参与触发喷嚏。"
+            ],
+            [
+              "吸收",
+              "鼻黏膜面积较大且血管丰富，可支持局部药物吸收。"
+            ]
+          ],
+          "framework": [
+            "分辨共鸣减弱和过多",
+            "区分鼻腔反射和黏膜吸收"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "weak": false
+        },
+        {
+          "id": "nasal-sinus-functions",
+          "title": "鼻窦的生理作用",
+          "chapter": "鼻与鼻窦生理",
+          "summary": "从含气结构及黏膜连续性理解功能。",
+          "headers": [
+            "定位或功能",
+            "要点"
+          ],
+          "rows": [
+            [
+              "黏膜与共鸣",
+              "鼻窦增加黏膜面积，与鼻腔共同参与声音共鸣。"
+            ],
+            [
+              "含气与重量",
+              "鼻窦含气空腔可减轻颅骨的重量。"
+            ],
+            [
+              "潜在缓冲",
+              "笔记将缓冲部分外力列为作用之一，实际效果随受力条件而异。"
+            ]
+          ],
+          "framework": [
+            "把气腔和重量联系起来",
+            "把黏膜连续性和面积联系起来"
+          ],
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "weak": false
+        }
+      ],
+      "card": {
+        "id": "nasal-card",
+        "title": "鼻解剖和生理·精简知识卡片",
+        "rows": [
+          {
+            "label": "鼻腔分界",
+            "nodeId": "nasal-vestibule",
+            "text": "前鼻孔 → 鼻前庭 → 鼻阀 → 固有鼻腔 → 后鼻孔 → 鼻咽。鼻前庭有皮肤和鼻毛。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "label": "鼻腔四壁",
+            "nodeId": "nasal-walls",
+            "text": "内壁是鼻中隔；底壁前约 3/4 为上颌骨腭突，后约 1/4 为腭骨水平部；顶壁包括筛板；外侧壁有鼻甲和鼻道。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "label": "鼻中隔",
+            "nodeId": "nasal-septum",
+            "text": "方形软骨、筛骨垂直板及犁骨，另有上颌骨鼻嵴和腭骨鼻嵴。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "label": "鼻甲与腔隙",
+            "nodeId": "nasal-meatus",
+            "text": "上、中鼻甲属筛骨，下鼻甲是独立骨。各鼻道在对应鼻甲外下方，总鼻道在鼻甲与鼻中隔之间。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "label": "鼻窦与鼻泪管开口",
+            "nodeId": "nasal-drainage",
+            "text": "额窦、上颌窦、前组筛窦 → 中鼻道；后组筛窦 → 上鼻道；蝶窦 → 蝶筛隐窝；鼻泪管 → 下鼻道。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  2,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "label": "鼻窦毗邻",
+            "nodeId": "nasal-maxillary-a",
+            "text": "上颌窦底邻上颌 5、6、7 牙，顶为眶下壁。牙源感染可先累及上颌窦，再向眼眶蔓延。中鼻甲基板分隔前、后组筛窦，眶纸板隔开筛窦与眼眶。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "label": "血供与感觉",
+            "nodeId": "nasal-arterial",
+            "text": "黎氏区在鼻中隔前下部，有表浅动脉吻合。一般感觉来自眼神经 V1 和上颌神经 V2。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "label": "嗅觉与清洁",
+            "nodeId": "nasal-olfactory",
+            "text": "嗅丝穿筛孔至嗅球。鼻窦黏液朝窦口，鼻腔黏液朝鼻咽。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "label": "鼻周期与空气调节",
+            "nodeId": "nasal-airflow",
+            "text": "两侧下鼻甲容量血管交替充盈，总鼻阻力相对稳定。海绵状血窦助加温，腺体分泌助加湿。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  3,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "label": "共鸣与防御",
+            "nodeId": "nasal-resonance",
+            "text": "鼻腔和鼻窦参与共鸣；鼻毛、黏液纤毛系统和喷嚏反射参与清除外来颗粒。",
+            "sources": [
+              {
+                "sourceId": "notes",
+                "pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "nasal-q001",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-external",
+          "objective": "外鼻在面部的整体外形近似什么",
+          "prompt": "外鼻在面部的整体外形近似什么？",
+          "options": [
+            "长方体",
+            "倒置三棱锥",
+            "正立圆柱",
+            "扁平圆盘"
+          ],
+          "answer": 1,
+          "explanation": "鼻根在上，向前下方展开，整体近似倒置三棱锥。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q002",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-external",
+          "objective": "外鼻何处的皮脂腺较丰富，与粉刺好发相关",
+          "prompt": "外鼻何处的皮脂腺较丰富，与粉刺好发相关？",
+          "options": [
+            "内眦和上睑",
+            "鼻背上段和鼻梁",
+            "鼻根和眉间",
+            "鼻尖和鼻翼"
+          ],
+          "answer": 3,
+          "explanation": "鼻尖和鼻翼的皮肤含较多皮脂腺，是外鼻常见的粉刺好发区。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q003",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-external",
+          "objective": "鼻背上部的骨性支架包括哪块骨",
+          "prompt": "鼻背上部的骨性支架包括哪块骨？",
+          "options": [
+            "鼻骨",
+            "腭骨水平部",
+            "下鼻甲骨",
+            "犁骨"
+          ],
+          "answer": 0,
+          "explanation": "鼻骨与额骨鼻部、上颌骨额突参与外鼻上部骨性支架。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q004",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-external",
+          "objective": "外鼻中段主要由哪类软骨提供支撑",
+          "prompt": "外鼻中段主要由哪类软骨提供支撑？",
+          "options": [
+            "杓状软骨",
+            "会厌软骨",
+            "鼻外侧软骨",
+            "大翼软骨"
+          ],
+          "answer": 2,
+          "explanation": "鼻外侧软骨支撑中段；大翼软骨偏下，参与鼻翼支撑。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q005",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-external",
+          "objective": "外鼻感染经内眦静脉与眼静脉的交通，可能向哪处颅内静脉窦蔓延",
+          "prompt": "外鼻感染经内眦静脉与眼静脉的交通，可能向哪处颅内静脉窦蔓延？",
+          "options": [
+            "乙状窦",
+            "上矢状窦",
+            "海绵窦",
+            "横窦"
+          ],
+          "answer": 2,
+          "explanation": "内眦静脉可通过眼静脉与海绵窦交通，构成潜在传播途径。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q006",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-vestibule",
+          "objective": "从前鼻孔进镜时，哪一结构是鼻前庭与固有鼻腔的交界",
+          "prompt": "从前鼻孔进镜时，哪一结构是鼻前庭与固有鼻腔的交界？",
+          "options": [
+            "鼻内孔",
+            "嗅裂",
+            "后鼻孔",
+            "鼻中隔后缘"
+          ],
+          "answer": 0,
+          "explanation": "鼻内孔在笔记中也称鼻阈或鼻阀，位于两段的交界。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q007",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-vestibule",
+          "objective": "前鼻孔内侧见一处以长有鼻毛的皮肤为衬里的小腔，应定位在哪里",
+          "prompt": "前鼻孔内侧见一处以长有鼻毛的皮肤为衬里的小腔，应定位在哪里？",
+          "options": [
+            "鼻前庭",
+            "蝶筛隐窝",
+            "固有鼻腔后段",
+            "中鼻道"
+          ],
+          "answer": 0,
+          "explanation": "鼻前庭覆以皮肤，可见鼻毛、皮脂腺和汗腺。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q008",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-vestibule",
+          "objective": "沿固有鼻腔向后穿过后鼻孔，首先与哪个部位相通",
+          "prompt": "沿固有鼻腔向后穿过后鼻孔，首先与哪个部位相通？",
+          "options": [
+            "口咽",
+            "鼻咽",
+            "额窦",
+            "喉前庭"
+          ],
+          "answer": 1,
+          "explanation": "后鼻孔是固有鼻腔的后界，直接通向鼻咽。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q009",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-vestibule",
+          "objective": "固有鼻腔的冠状切面通常呈什么形态",
+          "prompt": "固有鼻腔的冠状切面通常呈什么形态？",
+          "options": [
+            "上下等宽",
+            "中央窄而上下均宽",
+            "顶窄下宽",
+            "顶宽下窄"
+          ],
+          "answer": 2,
+          "explanation": "笔记以顶窄下宽概括固有鼻腔的冠状形态。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q010",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-vestibule",
+          "objective": "鼻疖在鼻前庭好发，哪项局部结构最直接解释这一点",
+          "prompt": "鼻疖在鼻前庭好发，哪项局部结构最直接解释这一点？",
+          "options": [
+            "筛孔密集",
+            "存在鼻毛毛囊",
+            "存在鼻窦自然口",
+            "遍布嗅细胞"
+          ],
+          "answer": 1,
+          "explanation": "鼻前庭有鼻毛及其毛囊，鼻疖可起自这一部位的毛囊。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q011",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-septum",
+          "objective": "固有鼻腔的内侧壁由什么构成",
+          "prompt": "固有鼻腔的内侧壁由什么构成？",
+          "options": [
+            "硬腭",
+            "鼻甲群",
+            "筛板",
+            "鼻中隔"
+          ],
+          "answer": 3,
+          "explanation": "鼻中隔分隔左右鼻腔，也形成每侧固有鼻腔的内侧壁。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q012",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-septum",
+          "objective": "鼻中隔的方形软骨还有什么名称",
+          "prompt": "鼻中隔的方形软骨还有什么名称？",
+          "options": [
+            "辅翼软骨",
+            "鼻外侧软骨",
+            "鼻中隔软骨",
+            "大翼软骨"
+          ],
+          "answer": 2,
+          "explanation": "方形软骨是鼻中隔软骨的另称。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q013",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-septum",
+          "objective": "哪一块筛骨结构参与鼻中隔骨性组成",
+          "prompt": "哪一块筛骨结构参与鼻中隔骨性组成？",
+          "options": [
+            "筛骨垂直板",
+            "筛泡",
+            "眶纸板",
+            "筛板"
+          ],
+          "answer": 0,
+          "explanation": "筛骨垂直板参与骨性鼻中隔。筛板、筛泡和眶纸板位于其他部位。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q014",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-septum",
+          "objective": "哪块独立骨参与鼻中隔后下部的骨性支撑",
+          "prompt": "哪块独立骨参与鼻中隔后下部的骨性支撑？",
+          "options": [
+            "泪骨",
+            "犁骨",
+            "下鼻甲骨",
+            "颧骨"
+          ],
+          "answer": 1,
+          "explanation": "犁骨构成骨性鼻中隔的一部分。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q015",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-septum",
+          "objective": "除鼻中隔软骨、筛骨垂直板与犁骨外，笔记还列出哪对下方骨嵴",
+          "prompt": "除鼻中隔软骨、筛骨垂直板与犁骨外，笔记还列出哪对下方骨嵴？",
+          "options": [
+            "额骨眉弓与筛骨眶面",
+            "鼻骨下缘与下鼻甲游离缘",
+            "上颌骨鼻嵴与腭骨鼻嵴",
+            "上颌骨牙槽嵴与眶下缘"
+          ],
+          "answer": 2,
+          "explanation": "上颌骨鼻嵴和腭骨鼻嵴均参与鼻中隔下方支撑。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q016",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-walls",
+          "objective": "哪一结构形成固有鼻腔的底壁",
+          "prompt": "哪一结构形成固有鼻腔的底壁？",
+          "options": [
+            "硬腭",
+            "筛顶",
+            "软腭",
+            "额窦底"
+          ],
+          "answer": 0,
+          "explanation": "硬腭在上方构成鼻底，在下方构成口腔顶。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q017",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-walls",
+          "objective": "按笔记，鼻底前约四分之三主要由什么形成",
+          "prompt": "按笔记，鼻底前约四分之三主要由什么形成？",
+          "options": [
+            "上颌骨牙槽突",
+            "上颌骨腭突",
+            "筛骨垂直板",
+            "腭骨水平部"
+          ],
+          "answer": 1,
+          "explanation": "鼻底前段来自上颌骨腭突，后约四分之一来自腭骨水平部。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q018",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-walls",
+          "objective": "鼻腔顶壁前段涉及哪组结构",
+          "prompt": "鼻腔顶壁前段涉及哪组结构？",
+          "options": [
+            "下鼻甲与泪骨",
+            "上颌骨腭突与牙槽突",
+            "犁骨与腭骨水平部",
+            "鼻骨与额骨鼻突"
+          ],
+          "answer": 3,
+          "explanation": "鼻骨及额骨鼻突参与鼻腔顶壁的前段。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q019",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-walls",
+          "objective": "鼻腔顶的哪块骨板带有嗅丝通行的小孔",
+          "prompt": "鼻腔顶的哪块骨板带有嗅丝通行的小孔？",
+          "options": [
+            "眶纸板",
+            "中鼻甲基板",
+            "筛骨垂直板",
+            "筛板"
+          ],
+          "answer": 3,
+          "explanation": "筛板位于鼻腔顶，其筛孔是嗅丝通行的通道。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q020",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-walls",
+          "objective": "鼻腔顶的后段由哪一鼻窦的前壁参与构成",
+          "prompt": "鼻腔顶的后段由哪一鼻窦的前壁参与构成？",
+          "options": [
+            "额窦",
+            "蝶窦",
+            "前组筛窦",
+            "上颌窦"
+          ],
+          "answer": 1,
+          "explanation": "蝶窦前壁参与鼻腔顶壁后段。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q021",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-meatus",
+          "objective": "上鼻甲和中鼻甲属于哪块骨",
+          "prompt": "上鼻甲和中鼻甲属于哪块骨？",
+          "options": [
+            "筛骨",
+            "腭骨",
+            "蝶骨",
+            "上颌骨"
+          ],
+          "answer": 0,
+          "explanation": "上、中鼻甲均属于筛骨。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q022",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-meatus",
+          "objective": "骨性标本中，哪块鼻甲本身是一块独立骨",
+          "prompt": "骨性标本中，哪块鼻甲本身是一块独立骨？",
+          "options": [
+            "中鼻甲基板",
+            "上鼻甲",
+            "中鼻甲",
+            "下鼻甲"
+          ],
+          "answer": 3,
+          "explanation": "下鼻甲独立成骨；上、中鼻甲属于筛骨。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q023",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-meatus",
+          "objective": "鼻内镜沿上鼻甲的外下方观察，首先定位到哪条鼻道",
+          "prompt": "鼻内镜沿上鼻甲的外下方观察，首先定位到哪条鼻道？",
+          "options": [
+            "中鼻道",
+            "下鼻道",
+            "上鼻道",
+            "总鼻道"
+          ],
+          "answer": 2,
+          "explanation": "上、中、下鼻道位于相应鼻甲的外下方。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q024",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-meatus",
+          "objective": "探查鼻甲与鼻中隔之间的纵行腔隙时，记录哪个名称最准确",
+          "prompt": "探查鼻甲与鼻中隔之间的纵行腔隙时，记录哪个名称最准确？",
+          "options": [
+            "总鼻道",
+            "下鼻道",
+            "中鼻道",
+            "鼻前庭"
+          ],
+          "answer": 0,
+          "explanation": "总鼻道在鼻甲内侧和鼻中隔之间。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q025",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-meatus",
+          "objective": "笔记中，三块常见鼻甲中体积最小的是哪一块",
+          "prompt": "笔记中，三块常见鼻甲中体积最小的是哪一块？",
+          "options": [
+            "三者通常一样大",
+            "下鼻甲",
+            "上鼻甲",
+            "中鼻甲"
+          ],
+          "answer": 2,
+          "explanation": "上鼻甲为三块常见鼻甲中最小者。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q026",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ostiomeatal",
+          "objective": "中鼻甲的哪一部分把筛房分成前、后两组",
+          "prompt": "中鼻甲的哪一部分把筛房分成前、后两组？",
+          "options": [
+            "中鼻甲基板",
+            "中鼻甲的前端",
+            "中鼻甲的游离下缘",
+            "中鼻甲的内侧黏膜"
+          ],
+          "answer": 0,
+          "explanation": "中鼻甲基板是区分前后组筛房的解剖标志。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q027",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ostiomeatal",
+          "objective": "中鼻甲基板向外附着到哪块骨板",
+          "prompt": "中鼻甲基板向外附着到哪块骨板？",
+          "options": [
+            "腭骨水平部",
+            "筛板",
+            "眶纸板",
+            "筛骨垂直板"
+          ],
+          "answer": 2,
+          "explanation": "笔记描述中鼻甲后部向外转折并附着于眶纸板，构成基板。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q028",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ostiomeatal",
+          "objective": "按笔记，窦口鼻道复合体以哪个通道为中心描述",
+          "prompt": "按笔记，窦口鼻道复合体以哪个通道为中心描述？",
+          "options": [
+            "蝶筛隐窝",
+            "后鼻孔",
+            "下鼻道",
+            "筛漏斗"
+          ],
+          "answer": 3,
+          "explanation": "窦口鼻道复合体是以筛漏斗为中心的中鼻道邻近区域。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q029",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ostiomeatal",
+          "objective": "内镜发现一条名为半月裂的结构，应将它归入哪个区域",
+          "prompt": "内镜发现一条名为半月裂的结构，应将它归入哪个区域？",
+          "options": [
+            "下鼻道区域",
+            "中鼻道区域",
+            "鼻前庭区域",
+            "蝶筛隐窝区域"
+          ],
+          "answer": 1,
+          "explanation": "钩突、筛泡、半月裂和筛漏斗均属中鼻道相关解剖。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q030",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ostiomeatal",
+          "objective": "额窦、上颌窦和前组筛窦的通气引流同时异常，优先辨认哪个共同区域",
+          "prompt": "额窦、上颌窦和前组筛窦的通气引流同时异常，优先辨认哪个共同区域？",
+          "options": [
+            "蝶筛隐窝",
+            "窦口鼻道复合体",
+            "鼻中隔前下部",
+            "下鼻道后端"
+          ],
+          "answer": 1,
+          "explanation": "三者同属前组鼻窦，其引流汇入中鼻道相关区域。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q031",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-drainage",
+          "objective": "鼻泪管末端开口在哪条鼻道",
+          "prompt": "鼻泪管末端开口在哪条鼻道？",
+          "options": [
+            "下鼻道",
+            "上鼻道",
+            "总鼻道",
+            "中鼻道"
+          ],
+          "answer": 0,
+          "explanation": "泪液经鼻泪管进入下鼻道。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q032",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-drainage",
+          "objective": "哪一组完整列出了前组鼻窦",
+          "prompt": "哪一组完整列出了前组鼻窦？",
+          "options": [
+            "上颌窦、后组筛窦、蝶窦",
+            "额窦、上颌窦、后组筛窦",
+            "额窦、蝶窦、前组筛窦",
+            "额窦、上颌窦、前组筛窦"
+          ],
+          "answer": 3,
+          "explanation": "前组由额窦、上颌窦与前组筛窦组成。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q033",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-drainage",
+          "objective": "上鼻道所接收的鼻窦引流来自哪一组",
+          "prompt": "上鼻道所接收的鼻窦引流来自哪一组？",
+          "options": [
+            "后组筛窦",
+            "前组筛窦",
+            "上颌窦",
+            "额窦"
+          ],
+          "answer": 0,
+          "explanation": "后组筛窦开口于上鼻道，蝶窦另开口于蝶筛隐窝。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q034",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-drainage",
+          "objective": "若在上鼻甲内后上方的隐窝观察到自然窦口，该窦口来自哪里",
+          "prompt": "若在上鼻甲内后上方的隐窝观察到自然窦口，该窦口来自哪里？",
+          "options": [
+            "上颌窦",
+            "前组筛窦",
+            "额窦",
+            "蝶窦"
+          ],
+          "answer": 3,
+          "explanation": "此隐窝是蝶筛隐窝，为蝶窦的开口位置。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q035",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-drainage",
+          "objective": "鼻腔炎症有时与邻近鼻窦黏膜病变并存，支持这种联系的直接解剖基础是什么",
+          "prompt": "鼻腔炎症有时与邻近鼻窦黏膜病变并存，支持这种联系的直接解剖基础是什么？",
+          "options": [
+            "鼻窦普遍经鼻泪管与鼻腔相通",
+            "鼻窦黏膜与鼻前庭皮肤直接过渡",
+            "鼻窦经窦口与鼻腔相通，黏膜连续",
+            "四组鼻窦均经后鼻孔排出分泌物"
+          ],
+          "answer": 2,
+          "explanation": "窦口提供腔道交通，鼻窦黏膜也与鼻腔黏膜连续。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q036",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-olfactory",
+          "objective": "按笔记，嗅裂的黏膜主要涉及鼻甲哪一面的黏膜及相对鼻中隔",
+          "prompt": "按笔记，嗅裂的黏膜主要涉及鼻甲哪一面的黏膜及相对鼻中隔？",
+          "options": [
+            "下鼻甲的内侧面",
+            "上、中鼻甲的外下方",
+            "上、中鼻甲的内侧面",
+            "下鼻甲的外下方"
+          ],
+          "answer": 2,
+          "explanation": "嗅裂区位于鼻腔上部，笔记将其定位在上、中鼻甲内侧及相对鼻中隔。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q037",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-olfactory",
+          "objective": "嗅上皮中直接感受气味的嗅细胞属于哪类神经元",
+          "prompt": "嗅上皮中直接感受气味的嗅细胞属于哪类神经元？",
+          "options": [
+            "双极神经元",
+            "假单极神经元",
+            "运动多极神经元",
+            "无轴突的支持细胞"
+          ],
+          "answer": 0,
+          "explanation": "嗅细胞是双极神经元，外周一端感受刺激，中枢突汇入嗅丝。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q038",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-olfactory",
+          "objective": "穿出筛孔后的嗅丝首先进入哪个中枢结构",
+          "prompt": "穿出筛孔后的嗅丝首先进入哪个中枢结构？",
+          "options": [
+            "丘脑",
+            "嗅球",
+            "三叉神经节",
+            "嗅皮层"
+          ],
+          "answer": 1,
+          "explanation": "嗅丝穿过筛孔后首先到达嗅球。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q039",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-olfactory",
+          "objective": "从嗅球继续传向嗅皮层的结构是什么",
+          "prompt": "从嗅球继续传向嗅皮层的结构是什么？",
+          "options": [
+            "眶下神经",
+            "嗅束",
+            "筛前神经",
+            "翼管神经"
+          ],
+          "answer": 1,
+          "explanation": "嗅球输出经嗅束向嗅皮层传递。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q040",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-olfactory",
+          "objective": "闻到烟味而及时发现环境危险，体现嗅觉哪项作用",
+          "prompt": "闻到烟味而及时发现环境危险，体现嗅觉哪项作用？",
+          "options": [
+            "压力调节",
+            "黏液清除",
+            "报警",
+            "空气加湿"
+          ],
+          "answer": 2,
+          "explanation": "识别可疑气味并提示危险是嗅觉的报警作用。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q041",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-respiratory",
+          "objective": "鼻腔后约三分之二的呼吸区主要覆有什么上皮",
+          "prompt": "鼻腔后约三分之二的呼吸区主要覆有什么上皮？",
+          "options": [
+            "单层立方上皮",
+            "复层角化鳞状上皮",
+            "假复层纤毛柱状上皮",
+            "单层扁平上皮"
+          ],
+          "answer": 2,
+          "explanation": "后部呼吸区由典型的假复层纤毛柱状上皮覆盖。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q042",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-respiratory",
+          "objective": "从组织学观察黏液毯，笔记列出的分泌来源在何处",
+          "prompt": "从组织学观察黏液毯，笔记列出的分泌来源在何处？",
+          "options": [
+            "筛板内的骨髓",
+            "嗅球内的突触层",
+            "鼻甲骨膜的纤维层",
+            "鼻黏膜下层的腺体"
+          ],
+          "answer": 3,
+          "explanation": "黏膜下腺的分泌物参与形成覆盖呼吸区的黏液毯。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q043",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-respiratory",
+          "objective": "鼻腔呼吸区的黏液毯截获颗粒后，纤毛通常将它送往哪里",
+          "prompt": "鼻腔呼吸区的黏液毯截获颗粒后，纤毛通常将它送往哪里？",
+          "options": [
+            "嗅裂",
+            "蝶筛隐窝",
+            "鼻前庭",
+            "鼻咽"
+          ],
+          "answer": 3,
+          "explanation": "鼻腔纤毛的主要运输方向朝后至鼻咽。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q044",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-respiratory",
+          "objective": "鼻窦腔里的分泌物在纤毛作用下先移向何处",
+          "prompt": "鼻窦腔里的分泌物在纤毛作用下先移向何处？",
+          "options": [
+            "鼻前庭的毛囊",
+            "该鼻窦的最低点",
+            "相邻鼻窦的骨壁",
+            "该鼻窦的自然开口"
+          ],
+          "answer": 3,
+          "explanation": "鼻窦内纤毛指向本窦开口，方向取决于开口位置。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q045",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-respiratory",
+          "objective": "除黏液腺外，下鼻甲表面黏膜还含哪种可分泌黏液的细胞",
+          "prompt": "除黏液腺外，下鼻甲表面黏膜还含哪种可分泌黏液的细胞？",
+          "options": [
+            "嗅感受神经元",
+            "成骨细胞",
+            "骨骼肌细胞",
+            "杯状细胞"
+          ],
+          "answer": 3,
+          "explanation": "笔记在下鼻甲的黏膜结构中列出杯状细胞和黏液腺。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q046",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-arterial",
+          "objective": "蝶腭动脉由哪一颈外动脉分支发出",
+          "prompt": "蝶腭动脉由哪一颈外动脉分支发出？",
+          "options": [
+            "舌动脉",
+            "面动脉",
+            "枕动脉",
+            "上颌动脉"
+          ],
+          "answer": 3,
+          "explanation": "笔记列出颈外动脉经上颌动脉至蝶腭动脉的供血链。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q047",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-arterial",
+          "objective": "筛前、筛后动脉由哪条动脉发出",
+          "prompt": "筛前、筛后动脉由哪条动脉发出？",
+          "options": [
+            "上颌动脉",
+            "眼动脉",
+            "蝶腭动脉",
+            "面动脉"
+          ],
+          "answer": 1,
+          "explanation": "眼动脉是颈内动脉系统的分支，并发出筛前、筛后动脉。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q048",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-arterial",
+          "objective": "鼻出血见鼻中隔前下部出血点，该点对应哪个常见区域",
+          "prompt": "鼻出血见鼻中隔前下部出血点，该点对应哪个常见区域？",
+          "options": [
+            "黎氏区",
+            "筛漏斗",
+            "鼻囟门",
+            "蝶筛隐窝"
+          ],
+          "answer": 0,
+          "explanation": "黎氏区位于鼻中隔前下部，是常见的前部出血区域。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q049",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-arterial",
+          "objective": "黎氏区容易发生出血，最直接的血管解剖依据是什么",
+          "prompt": "黎氏区容易发生出血，最直接的血管解剖依据是什么？",
+          "options": [
+            "下鼻甲容量血管交替改变",
+            "眶静脉向颅内回流",
+            "表浅动脉分支汇合",
+            "鼻黏膜淋巴管相互交通"
+          ],
+          "answer": 2,
+          "explanation": "多支动脉在浅表黏膜下吻合，有助于解释该部位易出血。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q050",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-arterial",
+          "objective": "同时列出颈外和颈内动脉两个鼻腔供血途径的是哪一组",
+          "prompt": "同时列出颈外和颈内动脉两个鼻腔供血途径的是哪一组？",
+          "options": [
+            "眼动脉途径与筛前动脉途径",
+            "上颌动脉途径与眼动脉途径",
+            "上颌动脉途径与面动脉途径",
+            "蝶腭动脉途径与上颌动脉途径"
+          ],
+          "answer": 1,
+          "explanation": "上颌动脉来自颈外动脉，眼动脉来自颈内动脉；其余配对不能代表两个系统。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q051",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-venous-neural",
+          "objective": "按笔记，鼻腔上部静脉经哪组血管与海绵窦相通",
+          "prompt": "按笔记，鼻腔上部静脉经哪组血管与海绵窦相通？",
+          "options": [
+            "颈浅静脉和甲状腺上静脉",
+            "眼上静脉和眼下静脉",
+            "舌静脉和咽静脉",
+            "枕静脉和耳后静脉"
+          ],
+          "answer": 1,
+          "explanation": "鼻腔上部可经眼上、眼下静脉与海绵窦相通。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q052",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-venous-neural",
+          "objective": "按笔记，吴氏静脉丛的经典定位在哪里",
+          "prompt": "按笔记，吴氏静脉丛的经典定位在哪里？",
+          "options": [
+            "鼻中隔前下部",
+            "上鼻甲内侧面",
+            "下鼻道外侧壁后部",
+            "中鼻甲游离缘前部"
+          ],
+          "answer": 2,
+          "explanation": "笔记把该丛定位在下鼻道外侧壁后部；这是局部解剖定位，不能据此推断所有后部鼻出血都由该丛引起。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q053",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-venous-neural",
+          "objective": "筛前神经归属三叉神经哪一支",
+          "prompt": "筛前神经归属三叉神经哪一支？",
+          "options": [
+            "下颌神经 V3",
+            "上颌神经 V2",
+            "眼神经 V1",
+            "三支均不涉及"
+          ],
+          "answer": 2,
+          "explanation": "筛前神经属于眼神经系统，参与鼻腔一般感觉。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q054",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-venous-neural",
+          "objective": "眶下神经是三叉神经哪一支的延续",
+          "prompt": "眶下神经是三叉神经哪一支的延续？",
+          "options": [
+            "三支均不涉及",
+            "上颌神经 V2",
+            "眼神经 V1",
+            "下颌神经 V3"
+          ],
+          "answer": 1,
+          "explanation": "眶下神经来自上颌神经，不能与眼神经分支混淆。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q055",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-venous-neural",
+          "objective": "按笔记，交感和副交感成分在翼管内组成哪条神经",
+          "prompt": "按笔记，交感和副交感成分在翼管内组成哪条神经？",
+          "options": [
+            "筛后神经",
+            "翼管神经",
+            "嗅神经",
+            "眶下神经"
+          ],
+          "answer": 1,
+          "explanation": "翼管神经包含交感与副交感成分，经翼管通向翼腭神经节区域。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q056",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-frontal",
+          "objective": "额窦的含气腔在何处形成",
+          "prompt": "额窦的含气腔在何处形成？",
+          "options": [
+            "筛骨迷路内",
+            "蝶骨体内",
+            "额骨内外板之间",
+            "上颌骨体内"
+          ],
+          "answer": 2,
+          "explanation": "额窦位于额骨内外两板之间。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q057",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-frontal",
+          "objective": "双侧额窦影像大小不对称，笔记提示哪种正常发育变异",
+          "prompt": "双侧额窦影像大小不对称，笔记提示哪种正常发育变异？",
+          "options": [
+            "额窦缺如总伴鼻中隔缺如",
+            "额窦可一侧甚至两侧未发育",
+            "额窦总在出生时等量形成",
+            "额窦大小原则上左右相同"
+          ],
+          "answer": 1,
+          "explanation": "额窦发育个体差异大，左右大小也可不同。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q058",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-frontal",
+          "objective": "额窦感染经较薄的后壁向后蔓延，会直接邻近哪个区域",
+          "prompt": "额窦感染经较薄的后壁向后蔓延，会直接邻近哪个区域？",
+          "options": [
+            "颅前窝及额叶硬脑膜",
+            "翼腭窝",
+            "上颌牙槽突",
+            "颅中窝蝶鞍底"
+          ],
+          "answer": 0,
+          "explanation": "额窦后壁毗邻颅前窝的额叶硬脑膜。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q059",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-frontal",
+          "objective": "额窦底壁的外侧部分对应何结构",
+          "prompt": "额窦底壁的外侧部分对应何结构？",
+          "options": [
+            "硬腭",
+            "眶顶",
+            "斜坡",
+            "眶底"
+          ],
+          "answer": 1,
+          "explanation": "笔记将额窦底壁外侧对应到眶顶，内侧与前筛顶相邻。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q060",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-frontal",
+          "objective": "额窦开口在该窦底的什么位置",
+          "prompt": "额窦开口在该窦底的什么位置？",
+          "options": [
+            "内侧",
+            "外侧",
+            "底壁不设开口",
+            "正中线后的斜坡侧"
+          ],
+          "answer": 0,
+          "explanation": "笔记记载额窦在窦底内侧开口，经前方引流通路通向中鼻道。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q061",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-a",
+          "objective": "哪一个通常为体积最大的鼻窦",
+          "prompt": "哪一个通常为体积最大的鼻窦？",
+          "options": [
+            "蝶窦",
+            "上颌窦",
+            "额窦",
+            "单个筛房"
+          ],
+          "answer": 1,
+          "explanation": "上颌窦位于上颌骨体内，通常是最大的鼻窦。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q062",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-a",
+          "objective": "上颌窦顶壁与眼眶哪一壁相对应",
+          "prompt": "上颌窦顶壁与眼眶哪一壁相对应？",
+          "options": [
+            "眶下壁",
+            "眶上壁",
+            "眶内侧壁",
+            "眶外侧壁"
+          ],
+          "answer": 0,
+          "explanation": "上颌窦的顶同时是眶下壁，构成两处相邻的解剖基础。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q063",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-a",
+          "objective": "上颌窦顶邻近的眶下管内主要通过什么",
+          "prompt": "上颌窦顶邻近的眶下管内主要通过什么？",
+          "options": [
+            "眶下血管和眶下神经",
+            "视神经和眼动脉",
+            "筛前动脉和筛前神经",
+            "翼管血管和翼管神经"
+          ],
+          "answer": 0,
+          "explanation": "眶下管位于眶底，内有眶下血管与眶下神经。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q064",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-a",
+          "objective": "上颌后牙的根尖感染向相邻的上颌窦扩展时，先接近窦的哪一面",
+          "prompt": "上颌后牙的根尖感染向相邻的上颌窦扩展时，先接近窦的哪一面？",
+          "options": [
+            "顶壁",
+            "前壁",
+            "后外壁",
+            "底壁"
+          ],
+          "answer": 3,
+          "explanation": "上颌窦底与牙槽突及上颌后牙根邻近，牙源性感染可由此累及窦腔。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q065",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-a",
+          "objective": "上颌窦前壁中央的浅凹在笔记中称为什么",
+          "prompt": "上颌窦前壁中央的浅凹在笔记中称为什么？",
+          "options": [
+            "泪囊窝",
+            "翼腭窝",
+            "蝶筛隐窝",
+            "尖牙窝"
+          ],
+          "answer": 3,
+          "explanation": "尖牙窝是上颌窦前壁中央较薄的凹陷区域。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q066",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-b",
+          "objective": "上颌窦内侧壁下部与哪条鼻道的外壁关系密切",
+          "prompt": "上颌窦内侧壁下部与哪条鼻道的外壁关系密切？",
+          "options": [
+            "下鼻道",
+            "总鼻道",
+            "上鼻道",
+            "蝶筛隐窝"
+          ],
+          "answer": 0,
+          "explanation": "上颌窦内侧壁构成下鼻道外壁的大部分；这是骨壁毗邻关系。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q067",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-b",
+          "objective": "上颌窦自然口在内侧壁相对偏哪个方向",
+          "prompt": "上颌窦自然口在内侧壁相对偏哪个方向？",
+          "options": [
+            "最下方正中",
+            "后外侧",
+            "前上方",
+            "后下方"
+          ],
+          "answer": 2,
+          "explanation": "笔记将自然窦口定位于上颌窦内侧壁前上方附近。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q068",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-b",
+          "objective": "笔记所说的鼻囟门是哪种组织构成的区域",
+          "prompt": "笔记所说的鼻囟门是哪种组织构成的区域？",
+          "options": [
+            "厚密质骨和骨膜",
+            "横纹肌和肌腱",
+            "透明软骨和软骨膜",
+            "黏膜和结缔组织"
+          ],
+          "answer": 3,
+          "explanation": "上颌窦内侧壁相关裂孔区有部分由黏膜与结缔组织封闭，称鼻囟门。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q069",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-b",
+          "objective": "上颌窦后外壁与哪组深部间隙相邻",
+          "prompt": "上颌窦后外壁与哪组深部间隙相邻？",
+          "options": [
+            "眶顶和蝶鞍",
+            "颏孔和下颌管",
+            "翼腭窝和颞下窝",
+            "泪囊窝和颅前窝"
+          ],
+          "answer": 2,
+          "explanation": "翼腭窝及颞下窝是笔记列出的上颌窦后外侧毗邻。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q070",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-maxillary-b",
+          "objective": "关于上颌窦在出生时的情况，哪项符合笔记",
+          "prompt": "关于上颌窦在出生时的情况，哪项符合笔记？",
+          "options": [
+            "出生时已存在",
+            "始终与额窦同时出现",
+            "最初位于蝶骨体",
+            "青春期才首次形成"
+          ],
+          "answer": 0,
+          "explanation": "上颌窦在出生时已存在，此后随生长发育继续变化。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q071",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ethmoid",
+          "objective": "筛窦基本的气腔组织形式是怎样的",
+          "prompt": "筛窦基本的气腔组织形式是怎样的？",
+          "options": [
+            "成排无气骨小梁",
+            "多个含气小房",
+            "单一均匀圆腔",
+            "一对软骨腔"
+          ],
+          "answer": 1,
+          "explanation": "筛窦由大小、数目和排列均可变化的多个含气小房组成。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q072",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ethmoid",
+          "objective": "一侧筛房可向中鼻甲内气化，而对侧没有。哪一解剖特点能解释这一点",
+          "prompt": "一侧筛房可向中鼻甲内气化，而对侧没有。哪一解剖特点能解释这一点？",
+          "options": [
+            "筛房从不向鼻甲方向延伸",
+            "筛房气化仅限于后组",
+            "筛房大小和分布常完全镜像",
+            "筛房的范围与两侧分布可不对称"
+          ],
+          "answer": 3,
+          "explanation": "筛房大小、排列和气化范围变异较大，可延伸入中鼻甲。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q073",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ethmoid",
+          "objective": "筛窦炎直接向外侧波及眼眶，重点观察哪块薄骨板",
+          "prompt": "筛窦炎直接向外侧波及眼眶，重点观察哪块薄骨板？",
+          "options": [
+            "腭骨水平部",
+            "眶纸板",
+            "筛骨垂直板",
+            "筛板"
+          ],
+          "answer": 1,
+          "explanation": "眶纸板形成筛窦外侧壁与眶内侧壁的重要部分。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q074",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ethmoid",
+          "objective": "阅读筛窦冠状影像时，哪处是筛窦的顶壁",
+          "prompt": "阅读筛窦冠状影像时，哪处是筛窦的顶壁？",
+          "options": [
+            "眶下壁",
+            "硬腭",
+            "下鼻道顶",
+            "筛顶"
+          ],
+          "answer": 3,
+          "explanation": "筛顶为筛窦上方的骨性边界。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q075",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-ethmoid",
+          "objective": "沿筛窦向后追踪，哪个结构在笔记中被列为其后界",
+          "prompt": "沿筛窦向后追踪，哪个结构在笔记中被列为其后界？",
+          "options": [
+            "额窦后壁",
+            "蝶窦前壁",
+            "上颌窦顶壁",
+            "鼻中隔前缘"
+          ],
+          "answer": 1,
+          "explanation": "筛窦后方以蝶窦前壁为邻。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q076",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sphenoid",
+          "objective": "蝶窦的主体位于哪块骨的哪一部位",
+          "prompt": "蝶窦的主体位于哪块骨的哪一部位？",
+          "options": [
+            "枕骨髁",
+            "筛骨垂直板",
+            "蝶骨体",
+            "额骨鼻突"
+          ],
+          "answer": 2,
+          "explanation": "蝶窦是蝶骨体内的含气腔。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q077",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sphenoid",
+          "objective": "蝶窦较厚的后壁对应哪个骨性区域",
+          "prompt": "蝶窦较厚的后壁对应哪个骨性区域？",
+          "options": [
+            "硬腭",
+            "眶底",
+            "斜坡",
+            "筛板"
+          ],
+          "answer": 2,
+          "explanation": "蝶窦后壁对应颅底的斜坡区。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q078",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sphenoid",
+          "objective": "蝶窦顶壁所形成的蝶鞍底上方承托什么",
+          "prompt": "蝶窦顶壁所形成的蝶鞍底上方承托什么？",
+          "options": [
+            "嗅球",
+            "小脑蚓部",
+            "泪腺",
+            "垂体"
+          ],
+          "answer": 3,
+          "explanation": "蝶鞍底承托垂体，蝶窦位于其下方。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q079",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sphenoid",
+          "objective": "蝶窦外侧薄骨壁邻近哪一静脉窦及重要动脉",
+          "prompt": "蝶窦外侧薄骨壁邻近哪一静脉窦及重要动脉？",
+          "options": [
+            "海绵窦和颈内动脉",
+            "横窦和颈外动脉",
+            "上矢状窦和大脑前动脉",
+            "乙状窦和椎动脉"
+          ],
+          "answer": 0,
+          "explanation": "蝶窦外侧邻海绵窦与颈内动脉，是重要的颅底毗邻。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q080",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sphenoid",
+          "objective": "蝶窦气化较明显时，哪一骨性管道可向窦腔内形成隆起",
+          "prompt": "蝶窦气化较明显时，哪一骨性管道可向窦腔内形成隆起？",
+          "options": [
+            "鼻泪管",
+            "眶下管",
+            "下颌管",
+            "视神经管"
+          ],
+          "answer": 3,
+          "explanation": "笔记指出蝶窦气化充分时可见视神经管和颈内动脉相邻的隆起。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q081",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-airflow",
+          "objective": "鼻阻力主要产生于鼻腔前方的哪个区域",
+          "prompt": "鼻阻力主要产生于鼻腔前方的哪个区域？",
+          "options": [
+            "鼻瓣区",
+            "蝶筛隐窝",
+            "嗅裂",
+            "后鼻孔"
+          ],
+          "answer": 0,
+          "explanation": "鼻瓣区在鼻腔前部较狭窄，对鼻阻力贡献较大。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q082",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-airflow",
+          "objective": "若鼻腔因狭窄而阻力明显升高，最直接的呼吸影响是什么",
+          "prompt": "若鼻腔因狭窄而阻力明显升高，最直接的呼吸影响是什么？",
+          "options": [
+            "经鼻气流更易通过",
+            "经鼻气流更难通过",
+            "鼻腔总表面积必然缩小",
+            "鼻窦自然口全部开放"
+          ],
+          "answer": 1,
+          "explanation": "阻力升高时，同等驱动压力下经鼻通气更受限制。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q083",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-airflow",
+          "objective": "生理性鼻周期主要依赖下鼻甲黏膜内什么结构交替变化",
+          "prompt": "生理性鼻周期主要依赖下鼻甲黏膜内什么结构交替变化？",
+          "options": [
+            "容量血管",
+            "鼻泪管末端",
+            "嗅丝末梢",
+            "黏膜下淋巴管"
+          ],
+          "answer": 0,
+          "explanation": "左右下鼻甲容量血管规律性交替收缩和充盈。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q084",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-airflow",
+          "objective": "一侧下鼻甲充盈、同侧阻力上升时，鼻周期对总阻力的典型影响是什么",
+          "prompt": "一侧下鼻甲充盈、同侧阻力上升时，鼻周期对总阻力的典型影响是什么？",
+          "options": [
+            "对侧阻力不变，总阻力急剧下降",
+            "对侧阻力升高，总阻力相对稳定",
+            "对侧阻力升高，总阻力持续增加",
+            "对侧阻力下降，总阻力相对稳定"
+          ],
+          "answer": 3,
+          "explanation": "左右阻力交替变化，双侧总鼻阻力相对稳定。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q085",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-airflow",
+          "objective": "笔记给出的生理性鼻周期常见时间尺度约为多久",
+          "prompt": "笔记给出的生理性鼻周期常见时间尺度约为多久？",
+          "options": [
+            "2–7 小时",
+            "2–7 周",
+            "2–7 天",
+            "2–7 分钟"
+          ],
+          "answer": 0,
+          "explanation": "笔记给出约 2–7 小时，实际个体存在差异。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q086",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-conditioning",
+          "objective": "参与鼻腔与吸入冷空气换热的黏膜结构是什么",
+          "prompt": "参与鼻腔与吸入冷空气换热的黏膜结构是什么？",
+          "options": [
+            "筛板筛孔",
+            "鼻泪管",
+            "海绵状血窦",
+            "嗅球"
+          ],
+          "answer": 2,
+          "explanation": "血管丰富的鼻黏膜通过热交换温暖吸入空气。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q087",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-conditioning",
+          "objective": "鼻腔给吸入空气增加水分，主要利用什么局部来源",
+          "prompt": "鼻腔给吸入空气增加水分，主要利用什么局部来源？",
+          "options": [
+            "嗅细胞轴突传递的信号",
+            "鼻骨骨髓释放的脂质",
+            "鼻毛角蛋白表面的油脂",
+            "黏膜腺体的含水分泌物"
+          ],
+          "answer": 3,
+          "explanation": "含水分泌物有助于湿润吸入空气。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q088",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-conditioning",
+          "objective": "刺激性粉末进入鼻腔，哪种反射能借快速气流直接清除刺激",
+          "prompt": "刺激性粉末进入鼻腔，哪种反射能借快速气流直接清除刺激？",
+          "options": [
+            "瞳孔对光反射",
+            "角膜反射",
+            "喷嚏反射",
+            "吞咽反射"
+          ],
+          "answer": 2,
+          "explanation": "喷嚏可通过瞬时高速气流排出部分刺激物。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q089",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-conditioning",
+          "objective": "鼻毛在进入鼻腔的颗粒防御中主要承担什么角色",
+          "prompt": "鼻毛在进入鼻腔的颗粒防御中主要承担什么角色？",
+          "options": [
+            "物理过滤",
+            "化学灭活",
+            "抗体分泌",
+            "黏膜主动吸收"
+          ],
+          "answer": 0,
+          "explanation": "鼻毛对入鼻颗粒起机械拦截作用。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q090",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-conditioning",
+          "objective": "按笔记，哪种鼻分泌成分属于非特异性防御",
+          "prompt": "按笔记，哪种鼻分泌成分属于非特异性防御？",
+          "options": [
+            "IgA",
+            "IgE",
+            "IgG",
+            "溶菌酶"
+          ],
+          "answer": 3,
+          "explanation": "溶菌酶与乳铁蛋白属于笔记列出的非特异性防御成分。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q091",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-resonance",
+          "objective": "鼻腔因阻塞而减弱鼻音共鸣时，可能出现哪种语音变化",
+          "prompt": "鼻腔因阻塞而减弱鼻音共鸣时，可能出现哪种语音变化？",
+          "options": [
+            "声门完全失声",
+            "声带麻痹性嗓音",
+            "闭塞性鼻音",
+            "开放性鼻音"
+          ],
+          "answer": 2,
+          "explanation": "鼻腔阻塞减少鼻腔共鸣，常表现为闭塞性鼻音。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q092",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-resonance",
+          "objective": "发音时软腭闭合不全、气流过多进入鼻咽，可产生什么变化",
+          "prompt": "发音时软腭闭合不全、气流过多进入鼻咽，可产生什么变化？",
+          "options": [
+            "眶下感觉减退",
+            "开放性鼻音",
+            "气管性喘鸣",
+            "闭塞性鼻音"
+          ],
+          "answer": 1,
+          "explanation": "腭咽闭合不良会造成鼻腔共鸣过多，表现为开放性鼻音。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q093",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-resonance",
+          "objective": "鼻腔部分药物可经黏膜吸收，笔记列出什么解剖基础",
+          "prompt": "鼻腔部分药物可经黏膜吸收，笔记列出什么解剖基础？",
+          "options": [
+            "鼻骨较薄且无腺体",
+            "黏膜面积较大且血管丰富",
+            "筛板带孔且嗅球位置浅",
+            "鼻毛密集且皮肤角化较厚"
+          ],
+          "answer": 1,
+          "explanation": "较大的黏膜面积和丰富的血供有利于局部吸收。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q094",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-resonance",
+          "objective": "鼻黏膜受刺激引发喷嚏时，笔记指出哪一神经参与感觉传入",
+          "prompt": "鼻黏膜受刺激引发喷嚏时，笔记指出哪一神经参与感觉传入？",
+          "options": [
+            "三叉神经",
+            "副神经",
+            "视神经",
+            "舌下神经"
+          ],
+          "answer": 0,
+          "explanation": "三叉神经负责鼻黏膜一般感觉，参与喷嚏反射的传入。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q095",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-resonance",
+          "objective": "鼻窦与鼻腔共同参与哪项发声功能",
+          "prompt": "鼻窦与鼻腔共同参与哪项发声功能？",
+          "options": [
+            "声带振动起声",
+            "声门开闭控制",
+            "支配喉部肌肉",
+            "声音共鸣"
+          ],
+          "answer": 3,
+          "explanation": "鼻腔和鼻窦是共鸣空间，影响声音特征。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q096",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sinus-functions",
+          "objective": "鼻窦含气对颅骨重量的直接作用是什么",
+          "prompt": "鼻窦含气对颅骨重量的直接作用是什么？",
+          "options": [
+            "增加头部软组织重量",
+            "减轻颅骨重量",
+            "增加骨髓重量",
+            "使颅骨重量固定不变"
+          ],
+          "answer": 1,
+          "explanation": "含气空腔以空气替代部分骨体积，可减轻头部骨性结构的重量。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q097",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sinus-functions",
+          "objective": "鼻窦黏膜与鼻腔黏膜连续，对总黏膜覆盖面积有何影响",
+          "prompt": "鼻窦黏膜与鼻腔黏膜连续，对总黏膜覆盖面积有何影响？",
+          "options": [
+            "将黏膜限制在鼻中隔",
+            "消除鼻窦内黏膜",
+            "使覆盖面积只由鼻甲决定",
+            "增加总黏膜面积"
+          ],
+          "answer": 3,
+          "explanation": "鼻窦腔内壁也被黏膜覆盖，增加相连的黏膜面积。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q098",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-sinus-functions",
+          "objective": "按笔记，鼻窦对脑和眼眶等相邻结构的潜在保护作用如何概括",
+          "prompt": "按笔记，鼻窦对脑和眼眶等相邻结构的潜在保护作用如何概括？",
+          "options": [
+            "可缓冲部分外力",
+            "可隔绝所有颅内压力变化",
+            "可阻止全部感染传播",
+            "可替代眶壁支撑眼球"
+          ],
+          "answer": 0,
+          "explanation": "笔记将部分外力的缓冲列为作用之一，实际保护程度随受力方式等变化。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q099",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-external",
+          "objective": "按笔记，外鼻相关肌肉的运动神经来自哪一分支",
+          "prompt": "按笔记，外鼻相关肌肉的运动神经来自哪一分支？",
+          "options": [
+            "眶下神经",
+            "嗅神经",
+            "面神经颊支",
+            "筛前神经"
+          ],
+          "answer": 2,
+          "explanation": "笔记将外鼻运动归于面神经颊支；眶下神经参与一般感觉。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-q100",
+          "revision": 1,
+          "type": "mcq",
+          "nodeId": "nasal-conditioning",
+          "objective": "在鼻黏膜分泌物中，哪一成分属于免疫球蛋白",
+          "prompt": "在鼻黏膜分泌物中，哪一成分属于免疫球蛋白？",
+          "options": [
+            "乳铁蛋白",
+            "溶菌酶",
+            "IgA",
+            "黏蛋白"
+          ],
+          "answer": 2,
+          "explanation": "IgA 属于免疫球蛋白，乳铁蛋白及溶菌酶属于笔记列出的非特异性防御成分。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s01",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-vestibule",
+          "prompt": "从前鼻孔到鼻咽，按顺序写出鼻前庭、固有鼻腔及两处关键分界，并给出一个前庭的组织学定位线索。",
+          "answerText": "前鼻孔 → 鼻前庭 → 鼻阀（鼻内孔）→ 固有鼻腔 → 后鼻孔 → 鼻咽。鼻前庭覆有皮肤，可见鼻毛。",
+          "explanation": "鼻阀定位前庭后界，后鼻孔定位固有鼻腔后界。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s02",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-walls",
+          "prompt": "在鼻腔冠状断面上如何辨认四壁？补充底壁前后组成和顶壁与嗅丝通行相关的结构。",
+          "answerText": "内侧为鼻中隔，外侧为鼻甲及鼻道，底为硬腭（前约 3/4 上颌骨腭突，后约 1/4 腭骨水平部）。顶壁包括筛板，其筛孔通嗅丝。",
+          "explanation": "先确定四壁的相对方向，再补各骨性标志。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s03",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-meatus",
+          "prompt": "画出一侧中鼻甲和鼻中隔，标出总鼻道与中鼻道；再写上、中、下鼻甲的骨性归属。",
+          "answerText": "鼻中隔与鼻甲之间是总鼻道；中鼻甲外下方是中鼻道。上、中鼻甲属筛骨，下鼻甲独立成骨。",
+          "explanation": "鼻中隔在内侧，定位总鼻道要以鼻中隔和鼻甲为界。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s04",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-drainage",
+          "prompt": "分别列出前组鼻窦、后组筛窦、蝶窦和鼻泪管的引流终点。",
+          "answerText": "额窦、上颌窦、前组筛窦引流至中鼻道；后组筛窦至上鼻道；蝶窦至蝶筛隐窝；鼻泪管至下鼻道。",
+          "explanation": "前组共同引流，后组有两个不同出口。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s05",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-respiratory",
+          "prompt": "从上颌窦内到鼻咽，简述一团黏液的两段纤毛运输路径。",
+          "answerText": "先由窦内纤毛运向上颌窦自然口，入中鼻道后随鼻腔黏液在纤毛作用下向后到达鼻咽。",
+          "explanation": "记录两个方向及中鼻道这一衔接位置。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s06",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-arterial",
+          "prompt": "各用一条箭头链表示颈外、颈内动脉对鼻腔的供血途径，并定位黎氏区。",
+          "answerText": "颈外动脉 → 上颌动脉 → 蝶腭动脉。颈内动脉 → 眼动脉 → 筛前、筛后动脉。黎氏区位于鼻中隔前下部，可见表浅动脉吻合。",
+          "explanation": "两条动脉链与前部出血区定位分别计入要点。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s07",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-olfactory",
+          "prompt": "从嗅细胞到嗅皮层列出主要通路，并指出嗅丝跨过的骨性界面。",
+          "answerText": "嗅细胞轴突汇成嗅丝，穿鼻顶筛板的筛孔至嗅球，再经嗅束传向嗅皮层。",
+          "explanation": "筛板是骨性界面，筛孔是通过的位置。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s08",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-maxillary-a",
+          "prompt": "用上颌窦的上下毗邻解释牙源性上颌窦炎，以及病变继续向上时的邻区风险。",
+          "answerText": "上颌后牙根邻牙槽突和上颌窦底，牙源感染可先累及上颌窦。窦顶为眶下壁，窦内感染向上扩展时可累及眼眶。",
+          "explanation": "按牙、窦底、窦腔、窦顶和眼眶的顺序解释。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s09",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-ethmoid",
+          "prompt": "在筛窦影像定位时，分别用哪些结构划分前后组、辨认外侧眶界和上方边界？",
+          "answerText": "前后组由中鼻甲基板分隔；外侧眶界的重要薄板是眶纸板；上方为筛顶。",
+          "explanation": "基板、眶纸板和筛顶对应三个不同的方位。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s10",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-sphenoid",
+          "prompt": "蝶窦高气化时怎样说明顶壁、后壁和外侧的三组重要邻接结构？",
+          "answerText": "顶壁为蝶鞍底，垂体在其上方；后壁对应斜坡；外侧邻海绵窦、颈内动脉及视神经，视神经管和颈内动脉可形成邻近隆起。",
+          "explanation": "由蝶窦腔向三个方向定位，注意气化程度可影响隆起。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s11",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-airflow",
+          "prompt": "解释左右鼻腔交替通畅且整体通气变化不大的机制，并说明鼻瓣区在经鼻阻力中的作用。",
+          "answerText": "左右下鼻甲黏膜容量血管交替充盈与收缩，同侧鼻阻力分别升高和下降，双侧总阻力相对稳定。鼻瓣区位于鼻腔前部较窄处，对经鼻阻力贡献较大。",
+          "explanation": "鼻周期来自下鼻甲黏膜血管变化；鼻瓣区提供重要的结构性阻力。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nasal-s12",
+          "revision": 1,
+          "type": "short",
+          "nodeId": "nasal-conditioning",
+          "prompt": "吸入冷干、含尘空气时，分别用解剖结构说明鼻腔如何加温、加湿并清除颗粒。",
+          "answerText": "鼻黏膜的海绵状血窦参与换热，黏膜腺体的含水分泌物帮助加湿。鼻毛先拦截颗粒，黏液捕集并由纤毛向鼻咽转运，喷嚏可排出部分刺激物。",
+          "explanation": "加温、加湿、捕获与转运分别对应不同结构和机制。",
+          "sources": [
+            {
+              "sourceId": "notes",
+              "pages": [
+                3,
+                7
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
